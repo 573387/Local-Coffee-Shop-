@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Reviews</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+<div class="logo">
+<img src="logo.png">
+<h1>Local Coffee Shop</h1>
+</div>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="reviews.html" class="active">Reviews</a></li>
+</ul>
+</nav>
+</header>
+
+<div class="container">
+
+<h2 class="page-title">Customer Reviews</h2>
+
+<div class="review">
+<h3>★★★★★ Sarah M.</h3>
+<p>Amazing atmosphere and the best latte in town.</p>
+</div>
+
+<div class="review">
+<h3>★★★★★ James T.</h3>
+<p>Friendly staff and fantastic coffee selection.</p>
+</div>
+
+<form id="reviewForm">
+
+<h3>Leave a Review</h3>
+
+<input type="text" placeholder="Your Name" required>
+
+<textarea rows="5"
+placeholder="Write your review..."
+required></textarea>
+
+<button type="submit">Submit Review</button>
+
+</form>
+
+</div>
+
+<footer>
+<p>© 2025 Local Coffee Shop</p>
+</footer>
+
+<script>
+document.getElementById("reviewForm")
+.addEventListener("submit", function(e){
+
+e.preventDefault();
+
+alert("Thank you! Your review has been submitted successfully.");
+
+this.reset();
+
+});
+</script>
+
+</body>
+</html>
